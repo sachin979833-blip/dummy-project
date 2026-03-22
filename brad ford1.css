@@ -1,0 +1,720 @@
+/* header open */
+.top{
+    margin: 0px;
+    border: 5px solid #00CEC9;
+    width: 100%;
+    background-color:  #0d6efd;
+    height: 177px;
+
+}
+
+
+.mid {
+    display: block;
+    margin: auto;
+    width: 30px;
+    position: relative;
+    overflow: visible;   /* 👈 overlap problem ka main solution */
+    z-index: 100;
+
+}
+
+.img-small {
+    width: 178px;
+    margin: 10px;
+    display: block;
+    border-radius: 78px;
+    padding: 5px;
+    background-color: bisque;
+
+}
+
+.img-mid{
+    height:800px ;
+    width: 100%;
+    
+}
+.navbar {
+     display: inline-block;
+    width: 2000px;  
+      text-align: left;
+      position: fixed;
+    top: 57px;
+    width: 100%;
+    left: 200px;
+    
+}
+
+.navbar li {
+    display: inline-block;
+    padding-left: 0px;
+
+}
+
+.navbar li a {
+    color: aquamarine;
+    text-decoration: none;
+    padding-left: 65px;
+    display: block;
+    text-align: center;
+
+}
+
+.navbar li a:hover,
+.navbar li a.active {
+    text-decoration: underline;
+    color: gray;
+}
+.navbar li {
+  position: relative;
+}
+
+.rd-navbar--has-dropdown {
+  position: relative;
+}
+.rd-navbar-dropdown {
+  position: absolute;
+  top: 100%;          /* About Us ke niche */
+  left: 0;
+  background: #fff;
+  min-width: 260px;
+  padding: 0;
+  margin-top: 5px;
+  list-style: none;
+  z-index: 9999;      /* 👈 overlap fix */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  display: none;
+}
+.rd-navbar--has-dropdown:hover .rd-navbar-dropdown {
+  display: block;
+}
+
+.rd-navbar-dropdown li a {
+  display: block;
+  padding: 14px 20px;   /* 👈 height badhegi */
+  font-size: 25px;      /* 👈 text bada */
+  line-height: 1.5;
+  color: #000;
+}
+
+.marquee {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.marquee span {
+  display: inline-block;
+  animation: alternatemove 8s linear infinite alternate;
+}
+
+@keyframes alternatemove {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(calc(100vw - 100%));
+  }
+}
+
+
+
+.im-top-brad{
+    width: 100%;
+    height: 600px;
+}
+/* h1 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: -24px;
+    padding-left: 19px;
+    margin-top: 50px;
+} */
+.ha{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* margin-top: -24px; */
+    padding-left: 19px;
+    margin-top: -3px; 
+}
+
+/* header close */
+.topimage{
+    position: relative;      /* parent reference */
+    width: 100%;
+    
+        margin-bottom: 0;
+        padding-bottom: 0;
+    
+      
+}
+  
+  .topimage h1{
+    position: absolute;
+    top: 50%;
+    left: 13%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 48px;
+    font-weight: bold;
+    text-align: left;
+    background: rgba(0,0,0,0.4); /* optional */
+    padding: 15px 30px;
+    border-radius: 10px;
+    text-shadow: 2px 2px 8px black;
+    background: none;      /* 👈 BOX REMOVE */
+    padding: 0;            /* 👈 extra space remove */
+    border-radius: 0;      /* 👈 curve remove */
+  }
+
+  .btn1{
+    position: absolute;
+    top: 73%;
+    left:1%;
+    padding: 10px 28px;
+    margin-left: 200px;
+    margin-top: 45px;
+    text-align: center;
+    background: #fe393c;
+    border-radius: 50px;
+    text-transform: capitalize;
+    letter-spacing: 1px;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+}
+
+.hs-btn1  {
+    display: block;
+    margin: 0px 9px;
+    /* background-color: black; */
+    color: white;
+    padding: 4px 14 px;
+    width: 226px;
+    /* border: 2px solid gray; */
+    border-radius: 6px;
+    font-size: 28px;
+    cursor: pointer;
+    /* font-family: 'Courier New', Courier, monospace; */
+    text-decoration: none;
+}
+
+.note{
+    border: 1px solid green;
+    margin: 0px;
+    padding: 0px;
+    text-align: center;   /* marquee ke andar text center */
+    background-color: aqua;
+        margin-top: 0;
+        padding-top: 0;
+      
+      
+}
+.ha{
+    text-align: center;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .form-box {
+    
+    width: 96.5%;
+    height: 800px;
+    margin: 0px;    /* top-bottom 50px, left-right center */
+    /* padding: 30px; */
+    border: 5px solid rebeccapurple;
+    display: flex;
+gap: 20px;
+padding: 20px;
+
+
+
+
+}
+
+  .about-us{
+    height: 400px;
+    width: 30%;
+    margin-top: 200px;
+}
+
+.form-box form {
+    width: 70%;
+    height: auto;
+    margin-top: 200px;
+}
+
+form{
+    width: 50%;
+    margin-left: auto;   /* 👈 RIGHT side push */
+    margin-right: 40px;  /* thoda gap right se */
+  }
+
+  form h1{
+    font-size: 50px;
+    letter-spacing: 2px;   /* letters ke beech gap */
+    line-height: 1.3;
+    margin-left: 110px;
+    text-align: center;
+    color: red;
+  }
+
+  form p{
+    font-size: 30px;
+    letter-spacing: 0.8px;  /* letter gap */
+    
+    margin: 6px 0;
+    margin-left: 110px;
+    text-align: center;
+  }
+
+  .boxaa{
+    
+    width: 100%;
+    height:800px;
+    border: 2px solid royalblue;
+    background-color:darkorchid;
+    text-align: center;
+  }
+
+  .boxa{
+    display: flex;
+    gap: 10px;   /* boxes ke beech space */
+    margin: 5px;
+    padding: 5px;
+  }
+  .boxb{
+    height: 300px;
+    width: 20%;
+    background-color: #fe393c;
+    margin: 30px;
+    margin-top: 70px;
+    
+  }
+  .off{
+    font-size: 50px;
+    letter-spacing: 2px;   /* letters ke beech gap */
+    line-height: 1.3;
+    margin-left: 110px;
+    text-align: center;
+    color: red;
+  }  
+
+  .boxb img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;         /* image properly fit hogi */
+  }
+
+  .btn2{
+    
+    text-align: center;
+    background: #0d6efd;
+    border-radius: 10px;
+    height: 50px;
+    width: 200px;
+  
+  }
+  .boxb h1{
+    background-color: white;  
+    border-radius: 5px;        /* optional: rounded corners */
+    height: auto;
+    text-align: center;
+    height: 200px;
+    font-size: 30px;
+  }
+
+  .form-boxs{
+    display: flex;
+    height: auto;
+    width: 100%;
+    margin: -12px;
+  }
+  
+  .awards{
+    height: 700px;
+    width: 60%;
+    background-color:gray;
+    margin: 0px;
+    padding: 0px;
+  }
+
+  .ha1{
+    font-size: 50px;
+    letter-spacing: 2px;   /* letters ke beech gap */
+    line-height: 1.3;
+    margin-left: 110px;
+    text-align: center;
+    color: red;
+  }
+  .pa1{
+    font-size: 30px;
+    letter-spacing: 0.8px;  /* letter gap */
+    
+    margin: 6px 0;
+    margin-left: 110px;
+    text-align: center;
+  }
+  .imaward{
+margin-top: 78px;
+margin-left: -78px;
+margin-top: 50px;
+  }
+
+  .award-row{
+    display: flex;
+    align-items: center;   /* 🔥 image aur h1 equal height me */
+    gap: 15px;
+    margin-left: 0px;
+    margin-top: 80px;
+  }
+  
+  .imaward{
+    width: 80px;
+    height: 80px;
+    
+  }
+  
+  .award-text h1{
+    margin: 0;
+    line-height: 1.1;
+    
+  }
+  .imward1{
+    margin-left: 150px;
+  }
+
+  
+  
+  .ima2{
+    
+    height: 700px;
+    width: 40%;
+    margin: 0px;
+    padding: 0px;
+  }
+
+  .stday{
+    height: 700px;
+    width:100.3%;
+  }
+
+  .num{
+    color: red;        /* jo color chaho */
+    font-weight: bold;
+    text-align: center;
+  }
+  
+.boxab{
+  width: 100%;
+    height:800px;
+    border: 2px solid royalblue;
+    background-color:whitesmoke;
+    text-align: center;
+}
+
+.ofe{
+  font-size: 50px;
+  letter-spacing: 2px;   /* letters ke beech gap */
+  line-height: 1.3;
+  margin-left: 110px;
+  text-align: center;
+  color: black;
+} 
+
+.boxb h2{
+  background-color: white;  
+  border-radius: 5px;        /* optional: rounded corners */
+  height: auto;
+  text-align: center;
+  height: 100px;
+  
+  
+}
+
+.boxc{
+  background-color: white;  
+  border-radius: 5px;        
+  height: auto;
+  text-align: center;
+  height: 2000px;
+}
+
+.view-btn{
+  display: block;
+  width: 187px;
+  height: 46px;
+  margin: 30px auto;     /* 🔥 center me */
+  padding: 12px 30px;
+  background: #dc3545;
+  color: white;
+  text-decoration: none;
+  font-size: 24px;
+  border-radius: 8px;
+  transition: 0.3s;
+  margin-top: 131px;
+}
+
+
+
+.view-btn:hover{
+  background: #b02a37;
+}
+
+  
+.auto-scroll{
+  width: 100%;
+  overflow: hidden;
+  padding: 20px 0;
+  background: #f5f5f5;
+}
+
+.scroll-track{
+  display: flex;
+  animation: autoScroll 30s linear infinite;
+}
+
+/* 👇 div ka size yahin control hoga */
+.item{
+  flex: 0 0 25%;   /* ek time me 4 div */
+  padding: 10px;
+}
+
+.item img{
+  width: 100%;
+  height: 400px;   /* image height badha di */
+  object-fit: cover;
+  border: 2px solid greenyellow;
+}
+
+/* 🔥 HOVER EFFECT */
+.item:hover img{
+  transform: scale(1.08);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+@keyframes autoScroll{
+  from{
+    transform: translateX(0);
+  }
+  to{
+    transform: translateX(-50%);
+  }
+}
+
+.end{
+  height: auto;
+  width: 100%;
+  display: flex;
+  /* border: 2px solid red;
+  background-color: aqua; */
+
+}
+
+  .end1{
+    height: 300px;
+    width: 33%;
+    /* background-color: red; */
+    margin: 5px;
+    padding: 5px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;   /* icon upar, number niche */
+    align-items: center;      /* center horizontally */
+    gap: 8px;                 /* icon & number ke beech gap */
+
+  }
+
+  .hs-btn5 {
+    display: block;
+    margin: 0px 9px;
+    /* background-color: black; */
+    color: white;
+    padding: 4px 14 px;
+    width: 226px;
+    /* border: 2px solid gray; */
+    border-radius: 6px;
+    font-size: 28px;
+    cursor: pointer;
+    /* font-family: 'Courier New', Courier, monospace; */
+    text-decoration: none;
+}
+
+ .btn5{
+  position: absolute;
+  
+  left:-121px;
+  padding: 10px 28px;
+  margin-left: 200px;
+  margin-top: 129px;
+  text-align: center;
+  background: black;
+  border-radius: 50px;
+  text-transform: capitalize;
+  letter-spacing: 1px;
+  font-weight: 600;
+  text-decoration: none;
+  border: none;
+}
+
+.hz{
+  font-size: 30px;
+    letter-spacing: 0.8px;  /* letter gap */
+    
+    margin: 6px 0;
+    text-align: center;
+    margin-top: 44px;
+  }
+  .hs-btn6 {
+    display: block;
+    margin: 0px 9px;
+    /* background-color: black; */
+    color: white;
+    padding: 4px 14 px;
+    width: 226px;
+    /* border: 2px solid gray; */
+    border-radius: 6px;
+    font-size: 28px;
+    cursor: pointer;
+    /* font-family: 'Courier New', Courier, monospace; */
+    text-decoration: none;
+}
+
+ .btn6{
+  position: absolute;
+  
+  display: block;
+  padding: 10px 28px;
+  
+  margin-top: 200px;
+  text-align: center;
+  background: black;
+  border-radius: 50px;
+  /* text-transform: capitalize; */
+  /* letter-spacing: 1px; */
+  /* font-weight: 600; */
+  text-decoration: none;
+  border: none;
+}
+.btn6 a{
+  text-decoration: none;   /* underline hatane ke liye */
+  color: white;            /* text color black */
+  font-size: 20px;
+} 
+
+.end1{
+  display: flex;
+  flex-direction: column;   /* icon upar, email niche */
+  align-items: center;
+  gap: 8px;
+}
+
+.mail-icon{
+  font-size: 24px;
+  width: 50px;
+  height: 50px;
+  color: #0d6efd;
+  background: #e7f1ff;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 50px;
+  display: inline-block;
+}
+
+.last{
+  height: 354px;
+  width: 100%;
+  /* border: 2px solid red;
+  background-color: green; */
+  
+  text-align: center;   /* image + heading dono center */
+ 
+  
+}
+
+
+
+.lastlo{
+  display: block;       /* image ko block bana diya */
+  margin: 0 auto;       /* image center */
+  height: 151px;
+  width: 154px;
+  margin-top: 34px;
+
+}
+
+.hz{
+  margin-top: 10px;     /* image ke niche gap */
+
+}
+
+.sachi{
+  display: flex;
+  background-color: whitesmoke;
+}
+
+.sac{
+  height: auto;
+  width: 50%;
+  /* border: 2px solid palevioletred;
+  background-color: aquamarine; */
+  margin: 0px;
+  padding: 0px;
+}
+
+.h1sac{
+  text-align: center;
+  font-size: 50px;
+  color: red;
+}
+
+.sachin{
+  font-size: 30px;
+  letter-spacing: 0.8px;  /* letter gap */
+  
+  margin: 6px 0;
+  margin-left: -2px;
+  text-align: center;
+}
+
+.sachin a{
+  text-decoration: none;   /* underline hatane ke liye */
+  color: black;            /* text color black */
+}
+
+.sachin a:hover{
+  color: gray;             /* hover par bhi black hi rahe */
+}
+
+
+.sach{
+  height: 500px;
+  width: 50%;
+  /* border: 2px solid palevioletred;
+  background-color: rebeccapurple; */
+  margin: 0px;
+  padding: 0px;
+
+}
+
+
+
+.busa{
+  display: block;
+  width: 240px;
+  height: 70px;
+  margin: auto;
+  margin-top: 80px;
+  margin-bottom: 80px; /* jitna space chahiye utna value */
+  background-color: #b02a37;
+  border-radius: 20px;
+
+}
+
+.busa a{
+  text-decoration: none;   /* underline hatane ke liye */
+  color: black;            /* text color black */
+  font-size: 40px;
+}
+
+.busa a:hover{
+  color: gray;             /* hover par bhi black hi rahe */
+}
+
